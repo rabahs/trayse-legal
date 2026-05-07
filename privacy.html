@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trayse — Privacy Policy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <p class="muted"><a href="index.html">← Trayse</a></p>
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: 2026-05-06</p>
+
+    <p>
+      Trayse is a personal travel companion mobile app. This policy describes
+      what data we collect, how we use it, and the controls you have over it.
+      It applies to the Android beta build and the staging API at this
+      domain. We are still in closed beta — only invited testers have access.
+    </p>
+
+    <h2>What we collect</h2>
+    <ul>
+      <li><strong>Account</strong>: email address (Firebase Authentication).</li>
+      <li><strong>Travel preferences</strong>: dietary restrictions, allergies,
+        notification density, and a free-text note you choose to share, all
+        edited from the Settings screen.</li>
+      <li><strong>Trips, bookings, places, and chat history</strong> you create
+        in the app, stored under your account in Google Cloud Firestore.</li>
+      <li><strong>Approximate or precise location</strong>: only when the app
+        is open and you grant permission. Used to fetch nearby venues, weather,
+        and (for users who set dietary = halal) prayer times.</li>
+      <li><strong>Push notification token</strong> (if you opt in) so we can
+        deliver booking reminders and geofence alerts.</li>
+      <li><strong>Diagnostic logs</strong>: per-turn token counts, request
+        latency, and hard-filter events, used to monitor the service. No raw
+        chat text is sent to third-party analytics.</li>
+    </ul>
+
+    <h2>How we use it</h2>
+    <ul>
+      <li>To provide travel recommendations and itineraries through chat.</li>
+      <li>To respect your dietary and allergy filters in every recommendation.</li>
+      <li>To send you booking reminders, prayer-time alerts, and geofence
+        notifications you have opted into.</li>
+      <li>To monitor and improve the service during the beta.</li>
+    </ul>
+
+    <h2>Third-party services</h2>
+    <p>Trayse uses the following Google services, all governed by Google's
+      own privacy policies:</p>
+    <ul>
+      <li><strong>Firebase Authentication, Firestore, Cloud Run, Cloud Logging,
+        Vertex AI (Gemini), Google Maps Places API, Cloud Scheduler, Pub/Sub,
+        Cloud Storage</strong> — owned by Google LLC.</li>
+      <li><strong>Open-Meteo</strong> — weather forecasts, no account needed.</li>
+      <li><strong>Aladhan</strong> — Islamic prayer times, no account needed.</li>
+      <li><strong>Expo Push Service</strong> — delivery layer for push
+        notifications.</li>
+    </ul>
+    <p>We do not sell your data. We do not run third-party analytics,
+      advertising SDKs, or tracking pixels.</p>
+
+    <h2>Where data lives</h2>
+    <p>Data is stored in Google Cloud (multi-region). Access is restricted to
+      the Trayse service account; the operator (you, the beta user) can pull
+      a full export through the app or by hitting <code>GET /api/me/export</code>.</p>
+
+    <h2>Your controls</h2>
+    <ul>
+      <li><strong>Export</strong>: in-app and via API. Returns a ZIP of every
+        record we hold against your account.</li>
+      <li><strong>Delete</strong>: tap "Delete my account" in Settings, confirm
+        twice. We then irreversibly remove all your trips, places, chat
+        history, preferences, and account record. This action cannot be
+        undone. Backups (if any) are wiped on the same Firestore retention
+        cycle.</li>
+      <li><strong>Permissions</strong>: location and notifications can be
+        revoked at any time from your phone's system settings.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Trayse is not directed at children under 13 and does not knowingly
+      collect data from them.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes materially, we will update the "Last updated"
+      date above and notify beta users in-app or by email.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests: <a href="mailto:rabahshihab@gmail.com">rabahshihab@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
